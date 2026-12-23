@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoBottle Product Landing Page</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header id="header">
+    <div class="logo">
+      <img
+        id="header-img"
+        src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/relaxing-cat.jpg"
+        alt="EcoBottle brand image"
+      >
+      <h2>EcoBottle</h2>
+    </div>
+
+    <nav id="nav-bar">
+      <a class="nav-link" href="#features">Features</a>
+      <a class="nav-link" href="#how-it-works">How It Works</a>
+      <a class="nav-link" href="#pricing">Pricing</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <h1>Stay Hydrated, Save the Planet</h1>
+      <p>Discover our stylish and reusable water bottles.</p>
+      <a href="#pricing" class="btn">Shop Now</a>
+    </section>
+
+    <section id="features">
+      <h2>Our Features</h2>
+
+      <div class="feature-container">
+
+        <div class="feature">
+          <h3>Eco-Friendly</h3>
+          <p>Made with reusable materials to reduce waste.</p>
+        </div>
+
+        <div class="feature">
+          <h3>Durable Design</h3>
+          <p>Designed for everyday use and long-lasting performance.</p>
+        </div>
+
+        <div class="feature">
+          <h3>Easy to Carry</h3>
+          <p>Lightweight and convenient for travel.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="how-it-works">
+      <h2>How It Works</h2>
+      <p>Watch this video to learn more.</p>
+
+      <iframe
+        id="video"
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/jfKfPfyJRdk"
+        title="Product Video"
+        allowfullscreen>
+      </iframe>
+    </section>
+
+    <section id="pricing">
+      <h2>Choose Your Bottle</h2>
+
+      <div class="pricing-container">
+
+        <div class="price-card">
+          <h3>Basic Bottle</h3>
+          <p class="price">₹299</p>
+          <p>500ml Capacity</p>
+          <p>Reusable Design</p>
+          <button type="button">Select</button>
+        </div>
+
+        <div class="price-card">
+          <h3>Premium Bottle</h3>
+          <p class="price">₹599</p>
+          <p>750ml Capacity</p>
+          <p>Insulated Design</p>
+          <button type="button">Select</button>
+        </div>
+
+        <div class="price-card">
+          <h3>Deluxe Bottle</h3>
+          <p class="price">₹899</p>
+          <p>1 Litre Capacity</p>
+          <p>Premium Design</p>
+          <button type="button">Select</button>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <h2>Stay Updated</h2>
+
+      <p>Subscribe to receive product updates.</p>
+
+      <form
+        id="form"
+        action="https://www.freecodecamp.org/email-submit"
+        method="get"
+      >
+
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter your email address"
+          required
+        >
+
+        <input
+          type="submit"
+          id="submit"
+          value="Subscribe"
+        >
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 EcoBottle. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
